@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Volleyball Fan Site - 28th Street Newport Beach</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #f0f8ff; color: #333; }
+        h1 { color: #007bff; }
+        button { padding: 10px 20px; margin: 10px; background-color: #28a745; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #218838; }
+        a { color: #007bff; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        #disqus_thread { max-width: 800px; margin: 20px auto; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Volleyball Fan Site!</h1>
+    <p>Watch me playing volleyball on the 28th Street Newport Beach surf cam. Click below to see the live view (courtesy of Surfline):</p>
+    <a href="https://www.surfline.com/surf-report/28th-st/584204204e65fad6a77099fb" target="_blank">View Live 28th Street Surf Cam</a>
+    
+    <h2>Cheer Me On!</h2>
+    <p>Click a button to play a cheer sound (turn up your volume!)</p>
+    <button onclick="playSound('cheer1')">Big Crowd Cheer!</button>
+    <audio id="cheer1" src="https://example.com/cheer1.mp3"></audio>
+    
+    <button onclick="playSound('cheer2')">Wild Applause!</button>
+    <audio id="cheer2" src="https://example.com/cheer2.mp3"></audio>
+    
+    <button onclick="playSound('cheer3')">Go Team!</button>
+    <audio id="cheer3" src="https://example.com/cheer3.mp3"></audio>
+    
+    <script>
+        function playSound(id) {
+            document.getElementById(id).play();
+        }
+    </script>
+    
+    <h2>Leave a Comment or Shoutout!</h2>
+    <div id="disqus_thread"></div>
+    <script>
+        (function() { // DON'T EDIT BELOW THIS LINE
+            var d = document, s = d.createElement('script');
+            s.src = 'https://YOUR_DISQUS_SHORTNAME.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+        })();
+    </script>
+    <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+</body>
+</html>
